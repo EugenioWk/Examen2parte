@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen parte 2</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* informacion de contacto */
+        .topbar {
+            font-size: 12px;
+            padding: 5px 15px;
+            display: flex;
+            justify-content: end;
+            gap: 15px;
+            background: #f5f5f5;
+        }
+
+        /* Imagen medidas y rtadio */
+        .hero-img {
+            width: 1400px;
+            height: 400px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Colocamos la informacion de contacto de la pagiuna usamos una clase de css sin mas y hacemos uso de felx y el color del teto con bootstrap -->
+    <div class="topbar d-flex justify-content-center text-danger">
+        <span>Madrid</span>
+        <span>info@fenixbyte.com</span>
+        <span>614 371 448</span>
+    </div>
+
+    <!-- A partir de aqui hacemos mas uso de bootsrap para los botones, dropdowns, colores, centrar y el logo -->
+    <div class="d-flex justify-content-between">
+        <h3>🔥Fenix Byte</h3>
+
+        <div class="d-flex justify-content-center">
+            <button class="btn btn-outline dropdown-toggle">Desarrollo Web</button>
+            <button class="btn btn-outline dropdown-toggle">Estrategia Digital</button>
+            <button type="button" class="btn">Portafolio</button>
+            <button type="button" class="btn">La Agencia</button>
+            <button type="button" class="btn">FAQs</button>
+        </div>
+
+        <div class="d-flex justify-content-end">
+            <button type="button" class=" btn btn-outline-danger">Contacto</button>
+        </div>
+    </div>
+
+    <!-- Aqui lo dividimos y colocamos texto sin mas y lo centramos al igual que la imagen -->
+    <div class="text-center p-4">
+
+        <span class="badge bg-light text-danger">IA, Posicionamiento</span>
+
+        <h2 class="mt-3">
+            ¿El SEO ha muerto? No, pero está mutando
+        </h2>
+
+        <p class="text-muted">
+            El SEO no ha muerto, se ha transformado.
+        </p>
+
+        <img src="https://img.unocero.com/2020/05/Uber.jpg" class="hero-img mt-3">
+
+    </div>
+
+    <div class="container mt-4">
+        <div class="row">
+
+            <!-- Creamos una tarjeta y la colocamos del aldo izquierdo con la columna y le agregamos un boton  -->
+            <div class="col-md-4">
+                <div class="card p-3 shadow-sm">
+
+                    <h5>El SEO ha muerto</h5>
+
+                    <p class="text-muted">Publicado</p>
+                    <p>24/06/2024</p>
+
+                    <hr>
+
+                    <p class="text-muted">Categoría</p>
+                    <p>IA posicionamiento</p>
+
+                    <hr>
+
+                    <p>
+                        Comparte el post <br>
+                        <a href="#">IG</a>
+                        <a href="#">FB</a>
+                        <a href="#">YT</a>
+                    </p>
+                    <br><br>
+
+                    <button class="btn btn-outline-dark">⬅️ Volver al Blog</button>
+
+                </div>
+            </div>
+
+            <!-- Colocamos el contenido del lado derecho con la columna asi partimos mitad y mitad  -->
+            <div class="col-md-8">
+
+                <h6>Qué vamos a ver:</h6>
+
+                <ul>
+                    <li>¿Ha muerto Google?</li>
+                    <li>El SEO sigue vivo</li>
+                    <li>IA y posicionamiento</li>
+                </ul>
+
+                <h5 class="mt-3">¿Ha muerto Google?</h5>
+
+                <p>
+                    Muchas personas creen que el SEO ha desaparecido,
+                    pero en realidad sigue evolucionando con la tecnología.
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Por ultimo agregamos un footer para los derechos de autor centramos el tecto y le damos color de fondo y colot al texto para que se vea -->
+    <footer class="text-center bg-dark text-white p-3 mt-4">
+        © 2026 Examen parte 2
+    </footer>
+</body>
+</html>
